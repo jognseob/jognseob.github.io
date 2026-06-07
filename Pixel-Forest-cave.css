@@ -1,0 +1,2013 @@
+/* 
+CSS by Freja (#8424).
+This code may not be altered, used, re-uploaded or sold without my permission!
+*/
+
+/* 
+══════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════
+GOOGLE FONTS
+══════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════
+*/
+@import url('https://fonts.googleapis.com/css2?family=Berkshire+Swash&family=Creepster&family=Dangrek&family=Delius&family=Emilys+Candy&family=Inconsolata:wght@200..900&family=La+Belle+Aurore&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Macondo&family=Manufacturing+Consent&family=Merienda:wght@300..900&family=Metamorphous&family=Monda:wght@400..700&family=Montserrat+Underline:ital,wght@0,100..900;1,100..900&family=New+Rocker&family=Oswald:wght@200..700&family=Pirata+One&family=Pixelify+Sans:wght@400..700&family=Press+Start+2P&family=Roboto:ital,wght@0,100..900;1,100..900&family=Rubik+Glitch&family=Rubik+Wet+Paint&family=Sekuya&family=Silkscreen:wght@400;700&family=Sirivennela&family=Smooch+Sans:wght@100..900&family=Sour+Gummy:ital,wght@0,100..900;1,100..900&family=Supermercado+One&family=Twinkle+Star&family=VT323&display=swap');
+
+
+/* 
+══════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════
+BODY
+══════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════
+*/
+/* Controls the main background of the entire page */
+body {
+    font-family: "Pixelify Sans", Helvetica, Tahoma, Arial, sans-serif;
+    background: url('https://i.ibb.co/9my7PLSz/e62ec1f1-eb2a-48e0-be8a-fcf3bf015a4c-forestfamilybyshaperka.gif');
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-attachment: fixed;
+    background-size: cover;
+    font-size: 14px;
+    color: #c1d7a4 !important;
+}
+
+/* Cave Stats & Sparring Text */
+.col-xs-12 > .auto .b,
+.right_odd .xsmall {
+    color: #c1d7a4 !important;
+}
+
+/* Removes the ugly border when clicking links */
+:focus:not(:focus-visible) {
+outline: none;
+box-shadow: none;
+}
+
+/* 
+══════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════
+TOPBAR
+══════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════
+*/
+
+/* Welcome back, Username */
+.topbar {
+    background: linear-gradient(180deg,rgba(13, 44, 52, 1) 0%, rgba(39, 87, 87, 1) 100%);
+    color: #c1d7a4;
+    border: groove 0px #f1eac7;
+    border-top: none;
+    border-bottom-left-radius: 0px;
+    border-bottom-right-radius: 0px;
+    font-size: 14px;
+    margin-bottom: 10px;
+    box-shadow: 3px 0px 0px 0px rgb(108, 157, 132),0px -3px 0px 0px rgb(108, 157, 132),-3px 0px 0px 0px rgb(108, 157, 132),0px 3px 0px 0px rgb(108, 157, 132);
+}
+
+/* Silver Beetle Image */
+img[src$="icon-beetle-silver.png"] {
+    content: url(https://static.lioden.com/img/layout/icon-beetle-silver.png) !important;
+}
+
+/* Gold Beetle Image */
+img[src$="icon-beetle-gold.png"] {
+    content: url(https://static.lioden.com/img/layout/icon-beetle-gold.png) !important;
+}
+
+/* 
+══════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════
+NAVBAR
+══════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════
+*/
+
+/* Navigation Bar (Den, Crossroads, Hoard, Oasis) etc */
+.navbar {
+    background: linear-gradient(180deg,rgba(13, 44, 52, 1) 0%, rgba(39, 87, 87, 1) 100%);
+    border: none;
+    box-shadow: 3px 0px 0px 0px rgb(108, 157, 132),0px -3px 0px 0px rgb(108, 157, 132),-3px 0px 0px 0px rgb(108, 157, 132),0px 3px 0px 0px rgb(108, 157, 132);
+    border-left: none;
+    border-right: none;
+    border-top-left-radius: 0px;
+    border-top-right-radius: 0px;
+}
+
+/* Border around the (☰) lines on phone */
+.navbar-default .navbar-toggle {
+    border-color: #a6c68291;
+}
+
+
+/* Color of the (☰) lines on phone */
+.navbar-default .navbar-toggle .icon-bar {
+    background: #a6c682 !important;
+}
+
+
+.navbar-default .navbar-toggle:hover,
+.navbar-default .navbar-toggle:focus {
+    background: transparent;
+}
+
+
+/* Border/Divider when expanding the bar on phone */
+.navbar-default .navbar-collapse,
+.navbar-default .navbar-form {
+    border-color: #ffffff3f !important;
+}
+
+/* Links */
+.navbar-default .navbar-nav > li > a {
+    color: #a6c682 !important;
+    text-shadow: none;
+}
+
+/* Links Hover */
+.navbar-nav > .active > a:hover,
+.navbar-default .navbar-nav > .active > a:focus,
+.navbar .active a:link,
+.navbar .active a:visited,
+.navbar .active a:active,
+.navbar .active a:focus,
+.navbar-default .navbar-nav li a:hover,
+.navbar-default .navbar-nav li a:focus {
+    background: #d4ebae9c;
+    color: #507953 !important;
+    border-radius: 0px;
+    border-left: solid 3px #5d8b6d;
+    border-right: solid 3px #5d8b6d;
+}
+
+
+
+/* 
+══════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════
+BREADCRUMB
+══════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════
+*/
+
+/* Home / Lions Name's Den */
+.breadcrumb,
+.center.b {
+    background: #4a6669;
+    border: none;
+    box-shadow: 3px 0px 0px 0px rgb(108, 157, 132),0px -3px 0px 0px rgb(108, 157, 132),-3px 0px 0px 0px rgb(108, 157, 132),0px 3px 0px 0px rgb(108, 157, 132);
+    border-radius: 0px;
+}
+
+.breadcrumb-item,
+.center.b {
+    color: #c1d7a4 !important;
+}
+
+/* CSS Credit */
+.breadcrumb::after {
+    content: "Free CSS by Freja (#8424)";
+    color: #c1d7a4;
+    position: absolute;
+    right: 15%;
+    }
+
+
+/* 
+══════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════
+HEADERS
+══════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════
+*/
+
+/* Big "Name's Den" title, Cave, Clan & Branch Names */
+h1 {
+	color: #d4ebae;
+	font-size: 28px;
+    text-shadow: 0px 0px 2px #000;
+}
+
+
+/* Clan Description title */
+h2 {
+	color: #d4ebae;
+	font-size: 24px;
+    margin-bottom: -25px;
+}
+
+/* Feed All Play All Titles */
+h3 {
+	color: #fff;
+	font-size: 20px;
+}
+
+/* Sidebar Titles */
+.sidebar h3 {
+	color: #fff;
+	font-size: 20px;
+    text-shadow: 0px 0px 2px #000;
+}
+
+/* 
+══════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════
+MAIN
+══════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════
+*/
+
+/* Lioden Logo */
+div.container.main>div:nth-child(1)>nav>div.navbar-header>a>img {
+	content: url('https://i.ibb.co/PHLbPp2/logo-full-2.png');
+}
+
+
+.col-md-9 {
+    background: none; /* IGNORE */
+}
+
+
+.col-md-3 {
+    background: none; /* IGNORE */
+}
+
+
+/* Controls the background behind territory and sidebar boxes */
+.container.main {
+	background: #0d0e1fb0;
+    box-shadow: 3px 0px 0px 0px rgb(108, 157, 132),0px -3px 0px 0px rgb(108, 157, 132),-3px 0px 0px 0px rgb(108, 157, 132),0px 3px 0px 0px rgb(108, 157, 132);
+	border: none;
+    border-top: none !important;
+	border-radius: 0px;
+}
+
+
+/* Footer with Lioden Copyright Text */
+.footer {
+    background: #0d0e1fb0;
+	border: none;
+    box-shadow: 3px 0px 0px 0px rgb(108, 157, 132),0px -3px 0px 0px rgb(108, 157, 132),-3px 0px 0px 0px rgb(108, 157, 132),0px 3px 0px 0px rgb(108, 157, 132);
+    color: #c1d7a4;
+    border-radius: 0px;
+    padding-top: 10px;
+}
+
+
+/* Footer Icon */
+.col-xs-2 img {
+filter: brightness(1000%) !important; /* Higher number = Brighter images */
+}
+
+
+/* 
+══════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════
+TABLES
+══════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════
+*/
+
+/* Table Headers */
+.top, 
+.table th, 
+.left h3, 
+div.feature h3 {
+	background: linear-gradient(180deg,rgba(13, 44, 52, 1) 0%, rgba(39, 87, 87, 1) 100%);
+    color: #e5f39d !important;
+    border-bottom: none !important;
+    box-shadow: 3px 0px 0px 0px rgb(108, 157, 132),0px -3px 0px 0px rgb(108, 157, 132),-3px 0px 0px 0px rgb(108, 157, 132),0px 3px 0px 0px rgb(108, 157, 132);
+    text-shadow: 0px 0px 2px #000;
+    border-top-left-radius: 0px;
+    border-top-right-radius: 0px;
+}
+
+/* Box Title Headers */
+.talltitle,
+.longtitle,
+.bigtitle,
+.mediumtitle,
+.smalltitle,
+h6{
+background: linear-gradient(180deg,rgba(13, 44, 52, 1) 0%, rgba(39, 87, 87, 1) 100%);
+color: #e5f39d;
+border: none;
+box-shadow: 3px 0px 0px 0px rgb(108, 157, 132),0px -3px 0px 0px rgb(108, 157, 132),-3px 0px 0px 0px rgb(108, 157, 132),0px 3px 0px 0px rgb(108, 157, 132);
+font-size: 15px;
+text-align: center;
+font-weight: bold;
+position: relative;
+border-bottom: none;
+border-top-left-radius: 0px;
+border-top-right-radius: 0px;
+border-bottom-left-radius: 0px;
+border-bottom-right-radius: 0px;
+}
+
+/* Hover Box Title */
+h6 {
+    margin-top: -5px;
+    margin-left: -5px;
+    width: 104%;
+    height: 34px;
+    padding: 7px;
+    border-bottom: none;
+    box-shadow: 3px 0px 0px 0px rgb(108, 157, 132),0px -3px 0px 0px rgb(108, 157, 132),-3px 0px 0px 0px rgb(108, 157, 132),0px 3px 0px 0px rgb(108, 157, 132);
+    border-top: none;
+    border-left: none;
+    border-right: none;
+    border-top-left-radius: 0px;
+    border-top-right-radius: 0px;
+}
+
+/* Table Footers */
+.bottom {
+	background: linear-gradient(0deg,rgba(13, 44, 52, 1) 0%, rgba(39, 87, 87, 1) 100%) !important;
+    color: #e5f39d;
+    border-top: none !important;
+    box-shadow: 3px 0px 0px 0px rgb(108, 157, 132),0px -3px 0px 0px rgb(108, 157, 132),-3px 0px 0px 0px rgb(108, 157, 132),0px 3px 0px 0px rgb(108, 157, 132);
+    border-bottom-right-radius: 0px ;
+    border-bottom-left-radius: 0px;
+}
+
+/* King's Table Footer Bottom Border */
+#about .bottom {
+    border-bottom: none;
+    box-shadow: 3px 0px 0px 0px rgb(108, 157, 132),0px -3px 0px 0px rgb(108, 157, 132),-3px 0px 0px 0px rgb(108, 157, 132),0px 3px 0px 0px rgb(108, 157, 132);
+}
+
+
+#player .right_odd {
+    background: linear-gradient(0deg,rgba(13, 44, 52, 1) 0%, rgba(39, 87, 87, 1) 100%) !important;
+    border-top: solid 3px #6c9d84 !important;
+    box-shadow: none !important;
+}
+
+/* Territory Boxes (King, player, sparring, allies etc) */
+.table, 
+#about, 
+div .feature, 
+#editdetailspanel .right,
+#pride .left {
+    background: #2b6464;
+    border: none;
+    box-shadow: 3px 0px 0px 0px rgb(108, 157, 132),0px -3px 0px 0px rgb(108, 157, 132),-3px 0px 0px 0px rgb(108, 157, 132),0px 3px 0px 0px rgb(108, 157, 132) !important;
+    border-radius: 0px !important;
+    border-collapse: separate
+}
+
+.right > .right, .table, .col-md-9 > .table {
+    border-radius: 0px !important;
+}
+
+
+/* Boxes Content */
+.tallbox,
+.tallboxAlt,
+.longbox,
+.longboxAlt,
+.bigbox,
+.bigboxAlt,
+.mediumbox,
+.mediumboxAlt,
+.smallbox,
+.smallboxAlt,
+.lefthoverbox,
+.bigboxhover,
+.bigboxhoverAlt,
+.mediumboxhover,
+.mediumboxhoverAlt,
+.smallboxhover,
+.smallboxhoverAlt{
+background: #2b6464;
+font-size: 14px;
+box-shadow: 3px 0px 0px 0px rgb(108, 157, 132),0px -3px 0px 0px rgb(108, 157, 132),-3px 0px 0px 0px rgb(108, 157, 132),0px 3px 0px 0px rgb(108, 157, 132) !important;
+padding: 8px;
+border: none;
+}
+
+/* Kings Image */
+#lion_image>div {
+    border-radius: 0% !important;
+    border: solid 2px #3c6a4c;
+    box-shadow: 3px 0px 0px 0px rgb(108, 157, 132),0px -3px 0px 0px rgb(108, 157, 132),-3px 0px 0px 0px rgb(108, 157, 132),0px 3px 0px 0px rgb(108, 157, 132) !important;
+}
+
+/* Kings Image Hover */
+div#lion_image:hover {
+    /*filter: contrast(90%);*/
+    filter: grayscale(0%);
+}
+
+/* Player Avatar */
+#player td.right > img {
+	border-radius: 0% !important;
+    border: none;
+}
+
+/* Left side of kings & players stats boxes */
+.inner-table .left, 
+#editdetailspanel .table .left, 
+#allies .left, 
+#clans .left,
+.right_odd,
+.item-header,
+.item-footer {
+    background: #377765 !important;
+    color: #1c3c33 !important;
+    border-radius: 0px !important;
+    border: none !important;
+    box-shadow: 2px 0px 0px 0px rgb(108, 157, 132),0px -2px 0px 0px rgb(108, 157, 132),-2px 0px 0px 0px rgb(108, 157, 132),0px 2px 0px 0px rgb(108, 157, 132) !important;
+}
+
+
+/* Right side of kings & players stats boxes */
+.inner-table .right,
+#pride .right,
+#pride,
+.col-md-9 > .table .left,
+.item {
+    background: #508a7a;
+    color: #345333;
+    border-radius: 0px;
+    border: none;
+    box-shadow: 2px 0px 0px 0px rgb(108, 157, 132),0px -2px 0px 0px rgb(108, 157, 132),-2px 0px 0px 0px rgb(108, 157, 132),0px 2px 0px 0px rgb(108, 157, 132) !important;
+}
+
+
+/* Space between the stats boxes */
+ .inner-table {
+  border-spacing: 8px;
+}
+
+
+/* Sidebar boxes */
+.col-md-3 .panel,
+.page-description {
+    background: #4a6669;
+    border: none;
+    box-shadow: 3px 0px 0px 0px rgb(108, 157, 132),0px -3px 0px 0px rgb(108, 157, 132),-3px 0px 0px 0px rgb(108, 157, 132),0px 3px 0px 0px rgb(108, 157, 132) !important;
+    border-radius: 0px;
+}
+
+
+/* Allies & Clan Memberships dividers */
+#allies .left, #clans .left {
+    background: #6c9d84 !important;
+    box-shadow: none !important;
+    height: 3px !important;
+    border-radius: 0px !important;
+    border: none !important;
+}
+
+/* Custom Divider for Allies & Clan Memberships */
+#allies .left::after, #clans .left::after {
+    content: "";
+    color: #fff4fa4a;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Custom Divider for Allies & Clan Memberships on smaller screens */
+@media only screen and (max-width: 600px) {
+    #allies .left::after, #clans .left::after {
+        content: "";
+    }
+}
+
+
+/* Removes the line in the player box */
+hr {
+border: none;
+margin-top: 2px;    
+}
+
+
+/* Centers links in player box when visiting own den */
+.center.xlarge {
+font-size: 13px !important;
+float: none !important;
+display: block !important;
+}
+
+
+/* Makes all the links in player profile 1 line */
+.right .xlarge {
+font-size: 13px;
+float: left;
+margin-left: 40px;
+}
+
+/* Makes all the links in player profile 1 line */
+.right p.center {
+float: left;
+margin-top: 0px !important;
+margin-left: 17px;
+display: flex;
+}
+
+
+/* Removes the :|: between links in player box */
+.xlarge .text-muted, .center .text-muted {
+    font-size: 0px !important;
+}
+
+
+/* Controls right side of the sparring box */
+#sparring .right_odd {
+    background: none !important;
+    border: none !important;
+    box-shadow: none !important;
+}
+
+.right_odd form {
+    margin-left: -10px;
+    
+}
+
+
+/* Header text inside the FAPA boxes */
+div.feature h3 {
+    padding: 8px 15px;
+    width: 409px;
+    font-size: 15px;
+    font-weight: bold;
+    top: -5px;
+    position: relative;
+    margin-left: -8px;
+    text-align: left;
+}
+
+/* Makes the FAPA boxes the same height */
+div .feature {
+    height: 155px;
+}
+
+/* Info text above the FAPA boxes */
+center > b {
+    color: #9cc3a5 !important;
+}
+
+
+/* FAPA number of days left */
+b span {
+color: #e5f39d !important;
+}
+
+
+/* View Breeding Req, View User Log & View Attack History Links (Normal Look) */
+/*
+.col-sm-4 .left, form div.left {
+    background: #eedebc;
+	border: groove 2px #cfa14a;
+    border-radius: 5px !important;
+}
+*/
+
+/* Hover for above */
+/*
+.col-sm-4 .left:hover,
+.col-sm-4 .left:focus,
+.left a:hover,
+.left a:focus {
+    color: #9e8a58 !important;
+}
+*/
+
+
+/* Same as above but with button look */
+.col-sm-4 .left {
+background: linear-gradient(180deg,rgba(132, 187, 131, 1) 0%, rgba(195, 215, 108, 1) 50%, rgba(229, 243, 157, 1) 100%);
+color: #fff !important;
+border: none;
+box-shadow: 2px 0px 0px 0px rgb(135, 193, 186),0px -2px 0px 0px rgb(135, 193, 186),-2px 0px 0px 0px rgb(135, 193, 186),0px 2px 0px 0px rgb(135, 193, 186) !important;
+text-shadow: 1px 1px 1px #000;
+font-weight: bold;
+font-size: 12px;
+border-radius: 0px !important;
+}
+
+/* Hover for above */
+.col-sm-4 .left:hover,
+.col-sm-4 .left:focus {
+background: linear-gradient(180deg,rgba(105, 156, 104, 1) 0%, rgba(175, 194, 93, 1) 50%, rgba(207, 222, 135, 1) 100%);
+color: #fff;
+border: none;
+text-shadow: 1px 1px 1px #000;
+font-weight: bold;
+font-size: 12px;
+border-radius: 0px;
+}
+
+
+/* Text Areas (Boxes where you write stuff) */
+textarea, ::placeholder, #fra_chatContainer #txtChatInput {
+    color: #000 !important;
+}
+
+
+/* Drop Downs */
+select,
+.s-chat-sidebar #label_currentChannel{
+	background: #dbe1d2 !important;
+	border-radius: 0px !important;
+	color: #000000 !important;
+	box-shadow: none !important;
+	text-shadow: none !important;
+}
+
+/* Background For Text Areas (Where you write stuff) */
+textarea,
+input, 
+textarea.form-control,
+.form-control {
+	background: #dbe1d2;
+    color: #000000;
+	border: 1px solid;
+    border-radius: 1px !important;
+}
+
+
+/* Ignore */
+form th, #sparring th {
+   border-top: none !important;
+    border-bottom-left-radius: 0px !important;
+    border-bottom-right-radius: 0px !important;
+}
+
+/* 
+══════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════
+ICON TWEAKS
+══════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════
+*/
+
+/* "Human Made" Footer Icon  */
+img[src$="hand_text.svg"] {
+    content: url(https://static.lioden.com/images/layout/hand_text.svg) !important;
+    filter: brightness(1%);
+}
+
+/* Friend Request Icon */
+img[src$="icon_den_friend.png"] {
+    content: url(https://static.lioden.com/images/layout/icon_den_friend.png) !important;
+}
+
+/* 
+══════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════
+EDIT YOUR DETAILS TWEAKS
+══════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════
+*/
+
+/* Edit your details header */
+form > .table {
+    border-radius: 0px !important;
+    box-shadow: none !important;
+    border-bottom: none !important;
+    border-top-left-radius: 0px !important;
+    border-top-right-radius: 0px !important;
+}
+
+#editdetailspanel .bottom {
+    border-top: solid 3px #6c9d84 !important;
+    
+}
+
+
+/* Edit your details left side */
+#editdetailspanel .table .left {
+    border-radius: 0px !important;
+    border: none !important;
+    box-shadow: none !important;
+    border-right: solid 3px #6c9d84 !important;
+}
+
+/* Edit your details right side */
+#editdetailspanel .right {
+    border-radius: 0px !important;
+    border: none !important;
+    box-shadow: none !important;
+}
+
+/* Edit your details footer */
+#editdetailspanel .table {
+  border-top-left-radius: 0px !important;
+    border-top-right-radius: 0px !important;
+    border-bottom-left-radius: 0px !important;
+    border-bottom-right-radius: 0px !important;
+    border-top: none;
+}
+
+
+/* 
+══════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════
+LINKS
+══════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════
+*/
+
+/* Links */
+a:link, 
+a:visited, 
+a:active, 
+.topbar a:link,
+.topbar a:visited,
+.topbar a:active, 
+.table .top a:link,
+.table .top a:visited,
+.table .top a:active,
+.table .bottom a:link, 
+.table .bottom a:visited, 
+.table .bottom a:active, 
+.featured-lion a:link, 
+.featured-lion a:active, 
+.featured-lion a:visited,
+.table th a:link, 
+.table th a:active, 
+.table th a:visited,
+.left h3:link,
+.left h3:active,
+.left h3:visited{
+	color: #f5facc !important;
+	text-decoration: none;
+    text-shadow: none;
+	font-weight: bold;
+}
+
+/* Links Hover */
+a:hover,
+a:focus, 
+.topbar a:hover,
+.topbar a:focus, 
+.table .top a:hover,
+.table .top a:focus,
+.table .bottom a:hover, 
+.table .bottom a:focus,
+.featured-lion a:hover,
+.featured-lion a:focus,
+.table th a:hover,
+.table th a:focus,
+.text-muted a:hover,
+.text-muted a:focus,
+.left h3:hover,
+.left h3:hover{
+	color: #8cb66b !important;
+	text-decoration: none;
+	font-weight: bold;
+}
+
+/* 
+══════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════
+PROGRESS BARS
+══════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════
+*/
+
+/* Background */  
+.progress {
+	background: #15283c;
+    border: none;
+    box-shadow: 2px 0px 0px 0px rgb(0, 0, 0),0px -2px 0px 0px rgb(0, 0, 0),-2px 0px 0px 0px rgb(0, 0, 0),0px 2px 0px 0px rgb(0, 0, 0) !important;
+	border-radius: 0px;
+    height: 16px;
+    }
+
+
+/* Bars Text */
+.progress div {
+    color: #dfe3c9;
+    top: 0px !important;
+}
+
+/* Energy */
+.progress-bar-warning {
+    background: #4c3b4b !important;
+	border-radius: 0px !important;
+}
+
+/* Hunger */
+.progress-bar-danger {
+    background: #578879 !important;
+	border-radius: 0px !important;
+}
+
+/* EXP & Progress */
+.progress-bar-success {
+    background: #4c3b4b !important;
+	border-radius: 0px !important;
+}
+
+/* Impression */
+.progress-bar {
+    background: #578879;
+    border-radius: 0px !important;
+}
+
+
+/* 
+══════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════
+CAVES AND MOUNDS
+══════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════
+*/
+
+/* Backgrounds */
+.cave-grid,.mound-grid {
+    background: #275757;
+	border: none;
+    box-shadow: 3px 0px 0px 0px rgb(108, 157, 132),0px -3px 0px 0px rgb(108, 157, 132),-3px 0px 0px 0px rgb(108, 157, 132),0px 3px 0px 0px rgb(108, 157, 132) !important;
+	border-radius: 0px !important;
+}
+
+/* Cave and mound images border */
+.cave-grid img, .mound-grid img {
+    border-bottom: solid 3px #6c9d84 !important;
+}
+
+/* Smaller mounds */
+.mound-grid {
+    width: 99%;
+    padding: 0px 0px 5px;
+    margin-left: -0px;
+    margin-bottom: 15px;
+}
+
+/* Mound images cover the entire box width */
+.mound-grid img {
+    width: 100%;
+    height: 90px;
+}
+
+
+/* UNSORTED CAVE IMAGE */
+img[src$="unsortedlionsbanner.png"] {
+    content: url(https://static.lioden.com/images/layout/unsortedlionsbanner.png) !important;
+}
+
+/* NESTING / PREGNANT LIONESSES IMAGE */
+img[src$="nestingbanner.png"] {
+    content: url(https://static.lioden.com/images/layout/nestingbanner.png) !important;
+}
+
+/* PRIDE OVERVIEW IMAGE */
+img[src$="prideoverviewbanner.png"] {
+    content: url(https://static.lioden.com/images/layout/prideoverviewbanner.png) !important;
+}
+
+/* ALL CAVES IMAGE */
+img[src$="cavedefault.jpg"] {
+    content: url(https://static.lioden.com/images/layout/cavedefault.jpg) !important;
+}
+
+/* EMPTY CAVES IMAGE */
+img[src$="caveunused.jpg"] {
+    content: url(https://static.lioden.com/images/layout/caveunused.jpg) !important;
+    filter: none;
+}
+
+/* UNSORTED MOUND IMAGE */
+img[src$="beetleunsorted.png"] {
+    content: url(https://static.lioden.com/images/layout/beetleunsorted.png) !important;
+}
+
+/* ALL MOUNDS IMAGE */
+img[src$="beetlemound.png"] {
+    content: url(https://static.lioden.com/images/layout/beetlemound.png) !important;
+}
+
+/* CREATE MOUND IMAGE */
+img[src$="addbeetlemound.png"] {
+    content: url(https://static.lioden.com/images/layout/addbeetlemound.png) !important;
+    filter: none;
+}
+
+
+/* 
+══════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════
+DYNASTY
+══════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════
+*/
+
+/* Makes Dynasty 1 Row */
+.dynastylist {
+    width: 170px;
+}
+
+/* Dynasty Images Background */
+.dynastylist .left {
+    background: none !important;
+    box-shadow: none;
+    border: none;
+}
+
+/* Dynasty Text Titles */
+.left h3 {
+    
+    font-size: 12px !important;
+    height: 25px;
+    padding: 4px;
+    font-weight: bold;
+    margin-bottom: 0px;
+    border-top-left-radius: 0px;
+    border-top-right-radius: 0px;
+    border-bottom-left-radius: 0px !important;
+    border-bottom-right-radius: 0px !important;
+    border: none;
+    border-bottom: none;
+}
+
+
+.left img {
+    border-top-left-radius: 0px !important;
+    border-top-right-radius: 0px !important;
+    border-bottom-left-radius: 0px !important;
+    border-bottom-right-radius: 0px !important;
+    border: none;
+    box-shadow: 3px 0px 0px 0px rgb(108, 157, 132),0px -3px 0px 0px rgb(108, 157, 132),-3px 0px 0px 0px rgb(108, 157, 132),0px 3px 0px 0px rgb(108, 157, 132) !important;
+    border-top: none;
+}
+
+
+/* Dynasty Image Links Hover */
+.left img:hover,
+.left img:focus{
+    filter: grayscale(50%);
+}
+
+
+/* King Dynasty */
+img[src$="den_ancestors.png"] {
+    content: url(https://static.lioden.com/images/layout/den_ancestors.png) !important;
+}
+
+/* Pride Dynasty */
+img[src$="den_ancestorsfem.png"] {
+    content: url(https://static.lioden.com/images/layout/den_ancestorsfem.png) !important;
+}
+
+/* Achievements */
+img[src$="den_achievements.png"] {
+    content: url(https://static.lioden.com/images/layout/den_achievements.png) !important;
+}
+
+/* Showcase */
+img[src$="den_showcase.png"] {
+    content: url(https://static.lioden.com/images/layout/den_showcase.png) !important;
+}
+
+/* Beetle Book */
+img[src$="den_beetlebook.png"] {
+    content: url(https://static.lioden.com/images/layout/den_beetlebook.png) !important;
+}
+
+
+/* 
+════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════
+ALERTS
+════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════
+*/
+
+/* Alerts */
+.alert-success, 
+.alert-danger,
+.alert-warning,
+.alert-info,
+.alert-custom1,
+.alert-custom2,
+.alert-custom3,
+.alert-custom4{
+    color: #000000ab;
+    border: none;
+    box-shadow: 2px 0px 0px 0px rgb(0, 0, 0),0px -2px 0px 0px rgb(0, 0, 0),-2px 0px 0px 0px rgb(0, 0, 0),0px 2px 0px 0px rgb(0, 0, 0) !important;
+    border-radius: 0px;
+    text-shadow: none;
+    padding: 7px 15px;
+}
+
+/* Alerts such as details have been saved */
+.alert-success {
+    background-color: #c0d9a2;
+}
+
+/* Alerts such as forum/pm notifications or lions leaving due to starvation */
+.alert-danger {
+    background-color: #a24b4b;
+}
+
+/* Alert such as gold beetle cost for beetle and territory slots */
+.alert-warning {
+    background-color: #e6d898;
+}
+
+/* Other alerts */
+.alert-info {
+    background-color: #64adc4;
+}
+
+/* Custom Alert 1 */
+.alert-custom1 {
+    background-color: #4a6669;
+}
+
+/* Custom Alert 2 */
+.alert-custom2 {
+    background-color: #4c3b4b;
+}
+
+/* Custom Alert 3 */
+.alert-custom3 {
+    background-color: #377765;
+}
+
+/* Custom Alert 4 */
+.alert-custom4 {
+    background-color: #e5f39d;
+}
+
+
+/* Alert Links */
+.alert-success a:link,
+.alert-success a:visited,
+.alert-success a:active,
+.alert-danger a:link,
+.alert-danger a:visited,
+.alert-danger a:active,
+.alert-warning a:link,
+.alert-warning a:visited,
+.alert-warning a:active,
+.alert-info a:link,
+.alert-info a:visited,
+.alert-info a:active,
+.alert-custom1 a:link,
+.alert-custom1 a:visited,
+.alert-custom1 a:active,
+.alert-custom2 a:link,
+.alert-custom2 a:visited,
+.alert-custom2 a:active,
+.alert-custom3 a:link,
+.alert-custom3 a:visited,
+.alert-custom3 a:active,
+.alert-custom4 a:link,
+.alert-custom4 a:visited,
+.alert-custom4 a:active{
+    color: #00000085 !important;
+}
+
+/* Alert Links on Hover */
+.alert-success a:hover,
+.alert-success a:focus,
+.alert-danger a:hover,
+.alert-danger a:focus,
+.alert-warning a:hover,
+.alert-warning a:focus,
+.alert-info a:hover,
+.alert-info a:focus,
+.alert-custom1 a:hover,
+.alert-custom1 a:focus,
+.alert-custom2 a:hover,
+.alert-custom2 a:focus,
+.alert-custom3 a:hover,
+.alert-custom3 a:focus,
+.alert-custom4 a:hover,
+.alert-custom4 a:focus{
+    color: #000 !important;
+}
+
+
+/* 
+════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════
+BUTTONS
+════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════
+*/
+
+/* Bookmark Button */
+input.floatright, input.floatright:hover {  
+    position: relative;
+    top: 2px;
+}
+
+/* Common Buttons */
+.select-control,
+a.button,
+button.button,
+input[type="button"],
+input[type="submit"],
+input[type="reset"],
+.mybutton{
+background: linear-gradient(180deg,rgba(132, 187, 131, 1) 0%, rgba(195, 215, 108, 1) 50%, rgba(229, 243, 157, 1) 100%);
+color: #fff !important;
+border: none;
+box-shadow: 2px 0px 0px 0px rgb(135, 193, 186),0px -2px 0px 0px rgb(135, 193, 186),-2px 0px 0px 0px rgb(135, 193, 186),0px 2px 0px 0px rgb(135, 193, 186) !important;
+text-shadow: 1px 1px 1px #000;
+font-weight: bold;
+font-size: 13px;
+border-radius: 0px !important;
+}
+
+
+/* Common Buttons Hover */
+.select-control:hover,
+a.button:hover,
+button.button:hover,
+input[type="button"]:hover,
+input[type="submit"]:hover,
+input[type="reset"]:hover,
+.mybutton:hover,
+.mybutton:focus{
+background: linear-gradient(180deg,rgba(105, 156, 104, 1) 0%, rgba(175, 194, 93, 1) 50%, rgba(207, 222, 135, 1) 100%);
+color: #fff;
+border: none;
+text-shadow: 1px 1px 1px #000;
+font-weight: bold;
+font-size: 13px;
+}
+
+
+/* Button Box */
+.mybutton{
+margin: 10px;
+padding: 4px 12px 3px 12px;
+cursor: pointer;
+}
+
+/* Button Box Hover */
+.mybutton:hover,
+.mybutton:focus {
+font-weight: bold;
+font-size: 13px;
+}
+
+/* Button Box Link Style */
+.mybutton a{
+color: #fff !important;
+text-shadow: 1px 1px 1px #000;
+}
+
+
+/* Red Buttons (Like Destroy Cave) */
+.select-control.bad,
+a.button.bad,
+button.button.bad,
+input[type="button"].bad,
+input[type="submit"].bad,
+input[type="reset"].bad {
+	background: #ff5454;
+	background: -moz-linear-gradient(top,  #ff5454 5%, #c62525 5%, #c62525 49%, #c62525 95%, #9b1d1d 95%);
+	background: -webkit-gradient(linear, left top, left bottom, color-stop(5%,#ff5454), color-stop(5%,#c62525), color-stop(49%,#c62525), color-stop(95%,#c62525), color-stop(95%,#9b1d1d));
+	background: -webkit-linear-gradient(top,  #ff5454 5%,#c62525 5%,#c62525 49%,#c62525 95%,#9b1d1d 95%);
+	background: -o-linear-gradient(top,  #ff5454 5%,#c62525 5%,#c62525 49%,#c62525 95%,#9b1d1d 95%);
+	background: -ms-linear-gradient(top,  #ff5454 5%,#c62525 5%,#c62525 49%,#c62525 95%,#9b1d1d 95%);
+	background: linear-gradient(to bottom,  #ff5454 5%,#c62525 5%,#c62525 49%,#c62525 95%,#9b1d1d 95%);
+	filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#ff5454', endColorstr='#9b1d1d',GradientType=0 );
+
+	color: #fff;
+	border: 1px solid #9b1d1d;
+	text-shadow: 1px 1px 0px #9b1d1d;
+	font-weight: bold;
+	font-size: 13px;
+	padding: 3px 12px;
+	margin: 2px 0;
+	border-radius: 3px !important;
+}
+
+/* Red Buttons Hover (Like Destroy Cave) */
+.select-control.bad:hover,
+a.button.bad:hover,
+button.button.bad:hover,
+input[type="button"].bad:hover,
+input[type="submit"].bad:hover,
+input[type="reset"].bad:hover {
+	background: #ff6f6f;
+	background: -moz-linear-gradient(top,  #ff6f6f 5%, #db3b3b 5%, #db3b3b 49%, #db3b3b 95%, #c42424 95%);
+	background: -webkit-gradient(linear, left top, left bottom, color-stop(5%,#ff6f6f), color-stop(5%,#db3b3b), color-stop(49%,#db3b3b), color-stop(95%,#db3b3b), color-stop(95%,#c42424));
+	background: -webkit-linear-gradient(top,  #ff6f6f 5%,#db3b3b 5%,#db3b3b 49%,#db3b3b 95%,#c42424 95%);
+	background: -o-linear-gradient(top,  #ff6f6f 5%,#db3b3b 5%,#db3b3b 49%,#db3b3b 95%,#c42424 95%);
+	background: -ms-linear-gradient(top,  #ff6f6f 5%,#db3b3b 5%,#db3b3b 49%,#db3b3b 95%,#c42424 95%);
+	background: linear-gradient(to bottom,  #ff6f6f 5%,#db3b3b 5%,#db3b3b 49%,#db3b3b 95%,#c42424 95%);
+	filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#ff6f6f', endColorstr='#c42424',GradientType=0 );
+
+	color: #fff;
+	border: 1px solid #9b1d1d;
+	text-shadow: 1px 1px 0px #9b1d1d;
+	font-weight: bold;
+	font-size: 13px;
+	padding: 3px 12px;
+	margin: 2px 0;
+	border-radius: 3px;
+}
+
+
+/* 
+════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════
+SCROLLBAR
+════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════
+*/
+
+/* Size */
+::-webkit-scrollbar
+{
+  width: 12px;
+}
+
+/* Background */
+::-webkit-scrollbar-track
+{
+  background: #5d8b6d;
+}
+
+/* Background Behind Arrows */
+::-webkit-scrollbar-button
+{
+  border-style: solid;
+  height: 12px;
+  width: 16px;
+  background: #5d8b6d /* Same color as Scrollbar Background */;
+}
+
+/* Thumb */
+::-webkit-scrollbar-thumb
+{
+  background: #9bce9a;
+  border-radius: 90px;
+  border: solid 3px #5d8b6d; /* Same color as Scrollbar Background */
+}
+
+/* Thumb Hover */
+::-webkit-scrollbar-thumb:hover
+{
+  background: #b9e1b8;
+}
+
+/* Arrow Up */
+::-webkit-scrollbar-button:vertical:decrement
+{
+  border-width: 0 6px 7px 8px;
+  border-color: transparent transparent /* Arrow Color > */ #9bce9a transparent;
+}
+
+/* Arrow Down */
+::-webkit-scrollbar-button:vertical:increment
+{
+  border-width: 7px 6px 0 8px;
+  border-color: /* Arrow Color > */ #9bce9a transparent rgba(0, 0, 0, 0) rgba(0, 0, 0, 0);
+}
+
+
+/* 
+══════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════
+COMMENT AND CHAT BOX
+══════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════
+*/
+
+/* Chat & Comment Messages (Odd) */
+.s-chat-message:nth-child(odd),
+#commentBox {
+    background: #377765;
+    color: #132822;
+    border-bottom: solid 1px #0d2c34 !important;
+}
+
+#fraSidebarChat iframe {
+    height: 110%;
+}
+
+/* Chat & Comment Messages (Even) */
+.s-chat-message:nth-child(even),
+.comment:nth-child(even) {
+    background: #508a7a !important;
+    color: #132822;
+    border-bottom: solid 1px #0d2c34 !important;
+}
+
+
+/* Comment Box Container */
+#commentBox {
+    border-radius: 0px !important;
+    height: 250px !important;
+    overflow: auto;
+    border: none !important;
+    box-shadow: 3px 0px 0px 0px rgb(108, 157, 132),0px -3px 0px 0px rgb(108, 157, 132),-3px 0px 0px 0px rgb(108, 157, 132),0px 3px 0px 0px rgb(108, 157, 132) !important;
+}
+
+
+
+/* Chat Box container */
+#chatMessageContainer {
+    border: solid 3px #6c9d84;
+	border-radius: 0px;
+}
+
+
+/* Every odd message */
+.comment:nth-child(even) {
+    border-top: solid 1px #0d2c34 !important;
+}
+
+
+/* Controls space between comment box and lion stat table */
+#comment {
+margin-bottom: 40px;
+}
+
+/* Timestamps */
+.commentText .text-muted,
+.s-chat-message_timestamp {
+    color: #2b4840;
+}
+
+/* Comment Box Hover (For collapsed box) */
+#commentBox:hover {
+    height: 250px !important;
+}
+
+
+/* Commentor's profile picture */
+.commentTag {
+    border-radius: 5px !important;
+}
+
+
+
+/* Pinned Message */
+#chatMessagePinned.s-chat-message__pinned {
+    background: url(//static.lioden.com/images/layout/sticky.png) no-repeat 10px 10px, linear-gradient(180deg,rgba(13, 44, 52, 1) 0%, rgba(39, 87, 87, 1) 100%) !important;
+    border-bottom: solid 3px #6c9d84 !important;
+	border-top: solid 2px #6c9d84 !important;
+    color: #84baae;
+    font-weight: bold;
+	margin-top: -10px;
+	padding-top: 10px;
+}
+
+
+/* Background of message when clicking the 3 dots of it */
+.s-chat-message.hasContext {
+    background-color: #69a567 !important;
+    border-left-color: #447542 !important;
+}
+
+/* Chat Menu Drop Down Background */
+	.s-chat-sidebar #fraChatChannelMenu, 
+#context-chatMenu .chatMenu-option,
+	#fraChatSettingsMenu .chatMenu-option, 
+#context-chatMenu, 
+.emoteList, #context-chatMenu .chatMenu-option,
+	#fraChatSettingsMenu .chatMenu-option {
+		background: #4a6669;
+        color: #fff;
+        border: solid 3px #6c9d84 !important;
+        border-radius: 0px;
+	}
+
+#context-chatMenu .chatMenu-option.chatMenu-confirm,
+	#fraChatSettingsMenu .chatMenu-option.chatMenu-confirm,
+	.chatMenu-confirm {
+		color: #8e0000;
+	}
+
+
+/* Chat Menu Drop Down Text Color */
+#fra_chatContainer .channelMenu .channelSwitcher {
+		color: #fff;
+	}
+
+
+/* Chat Menu Drop Down Current Selected Channel */
+#fra_chatContainer .channelMenu .channelSwitcher.active {
+background: #8dba94;
+color: #fff;
+border-radius: 0px !important;
+border: none;
+box-shadow: 2px 0px 0px 0px rgb(108, 157, 132),0px -2px 0px 0px rgb(108, 157, 132),-2px 0px 0px 0px rgb(108, 157, 132),0px 2px 0px 0px rgb(108, 157, 132) !important;
+}
+
+
+/* Chat Menu Drop Down Channel Hover */
+#fra_chatContainer .channelMenu .channelSwitcher:hover, 
+#context-chatMenu .chatMenu-option:hover,
+#fraChatSettingsMenu .chatMenu-option:hover {
+	background: #09262c;
+    color: #fff;
+border-radius: 0px !important;
+border: none;
+box-shadow: 2px 0px 0px 0px rgb(108, 157, 132),0px -2px 0px 0px rgb(108, 157, 132),-2px 0px 0px 0px rgb(108, 157, 132),0px 2px 0px 0px rgb(108, 157, 132) !important;
+	}
+
+
+/* Chat Icons */
+#btnChatSettings, #btnLoadNewMessages, .s-chat-message_menu {
+		    filter: brightness(1000%); /* Higher number = Brighter images */
+	}
+
+
+/* Character Counter */
+#txtChatContainer #lblCharacterCounter {
+    color: #ffffff;
+}
+
+
+/* Mod Messages */
+#fra_chatContainer .modMessage,
+	.s-chat-message__mod {
+		background: #98EE90 !important;
+		border-bottom-color: #7FCF77 !important;
+		border-top-color: #B2F3AC !important;
+		color: #243822 !important;
+		font-weight: bold !important;
+	}
+
+/* 
+════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════
+CAVE VIEW
+════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════
+*/
+
+/* Owned by Name (In Caves) */
+h1 small {
+	color: #d4ebae;
+    text-shadow: 0px 0px 2px #000;
+}
+
+
+/* Border Around Featured Lion Picture */
+.featured-lion img {
+    border: solid 3px #6c9d84;
+    border-bottom: none !important;
+    height: 100%;
+    border-top-left-radius: 0px;
+    border-top-right-radius: 0px;
+}
+
+/* Featured Lion text and link under picture */
+.center.b {
+    border: solid 3px #6c9d84;
+    padding: 5px;
+    box-shadow: none;
+    margin-bottom: 40px;
+    border-top-left-radius: 0px !important;
+    border-top-right-radius: 0px !important;
+}
+
+/* Ignore */
+.featured-lion {
+    background: none;
+}
+
+
+
+
+/* Ignore */
+#pride th {
+    border: none !important;
+    box-shadow: none !important;
+    border-radius: 0px !important;
+}
+
+
+/* Headers with LV, Stats, Name, Age & Status Titles */
+#pride .left {
+    border-left: none !important;
+    border-right: none !important;
+    box-shadow: none !important;
+    border-radius: 0px !important;
+}
+
+#pride .right {
+    border-left: none !important;
+    border-right: none !important;
+    border: none !important;
+    box-shadow: none !important;
+    border-radius: 0px !important;
+}
+
+
+/* Background for lions */
+#pride {
+   border-radius: 0px !important;
+    border-bottom-left-radius: 25px !important;
+    border-bottom-right-radius: 25px !important;
+}
+
+/* Background for every odd lion */
+.table .right_odd {
+    border-top: none !important;
+    border-bottom: none !important;
+    position: relative;
+    top: -1px;
+    border-left: none !important;
+    box-shadow: none !important;
+    border-right: none !important; 
+    border-radius: 0px !important;
+}
+
+/* Background for cubs */
+.right_cub {
+    background: #ffffff7d;
+    border-radius: 0px !important;
+    box-shadow: 0px 1px 0px 0px rgba(0, 0, 0, .04), 0px -1px 0px 0px rgba(0, 0, 0, .03);
+}
+
+
+/* Cave Stats Table & Clan Details  */
+.col-md-9 > .table {
+ border-radius: 0px !important;   
+}
+
+/* Cave Stats Left Side */
+.col-xs-12 > .table .left {
+    background: none;
+    border: none;
+    box-shadow: none;
+}
+
+
+/* Makes Cave Settings background one color */
+form .auto .b {
+    background: none;
+}
+
+/* Cave Settings */
+form .auto {
+    border-top: none;
+    border-bottom-left-radius: 0px !important;
+    border-bottom-right-radius: 0px !important;
+    box-shadow: none !important;
+}
+
+
+/* Cave Settings Footer */
+#pride .bottom, .auto .bottom {
+    border-radius: 0px;
+}
+
+
+/* 
+════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════
+CLAN TWEAKS
+════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════
+*/
+
+/* Fixes Clan Description text position */
+h2, .h2 {
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+
+/* 
+════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════
+BRANCH
+════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════
+*/
+
+/* Owned By */
+div .left {
+    background: none;
+    border-radius: 0px !important;
+}
+
+/* Header */
+.item-header {
+    border-left: 0px !important;
+    border-right: 0px !important;
+    border-top-left-radius: 0px !important;
+    border-top-right-radius: 0px !important;
+    border-bottom-left-radius: 0px !important;
+    border-bottom-right-radius: 0px !important;
+}
+
+/* Footer */
+.item-footer {
+    border-left: 0px !important;
+    border-right: 0px !important;
+    border-top-left-radius: 0px !important;
+    border-top-right-radius: 0px !important;
+    border-bottom-left-radius: 0px !important;
+    border-bottom-right-radius: 0px !important;
+}
+
+.item-footer td {
+    border: none;
+}
+
+.col-xs-12 > .auto .bottom {
+    box-shadow: none !important;
+    border-bottom: none !important;
+}
+
+/* Item Background */
+.item {
+    border-bottom: none !important;
+    border-top: none !important;
+    border-radius: 0px;
+    }
+
+
+.col-xs-12 > .auto th {
+    border-top: none !important;
+    
+}
+
+/* 
+════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════
+MEDIA QUERIES
+════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════
+*/
+
+/* Dynasty */
+@media only screen and (max-width: 600px) {
+    .dynastylist {
+        width: 136px;
+        margin: -11px;
+    }
+}
+
+/* Breadcrumb After */
+    @media only screen and (max-width: 600px) {
+        .breadcrumb::after {
+            right: 23%
+        }
+    }
+
+
+    /* Links in player profile on own profile visit */
+@media only screen and (max-width: 600px) {
+        .center.xlarge {
+            font-size: 12px !important;
+            top: 0px !important;
+            margin-left: 40px !important;
+            width: 300px !important;
+            height: 20px;
+            overflow: hidden;
+    white-space: nowrap;
+    float: left !important;
+    position: relative;
+        }
+    }    
+
+/* Links in player profile */
+     @media only screen and (max-width: 600px) {
+        .right p.center {
+            margin-left: 315px;
+            margin-right: -180px;
+            font-size: 11px;
+            top: -5px;
+            width: 220px;
+            overflow: hidden;
+    white-space: nowrap;
+            position: relative;
+        }
+    }
+
+/* Links in player profile */
+     @media only screen and (max-width: 600px) {
+        .right .xlarge {
+            margin-left: 8px;
+            font-size: 11px;
+            top: 20px;
+            position: relative;
+        }
+    }
+
+/* Links in player profile */
+     @media only screen and (max-width: 600px) {
+        .text-muted  {
+            margin: 1px;
+        }
+    }
+
+/* Removes the dotted lines over the chat box on mobile screens */
+.clear {
+    border-color: #ffffff00 !important;
+}
+
+
+/* Space between the feed all and recent allies boxes on phone */
+     @media only screen and (max-width: 600px) {
+        div .feature  {
+            margin-bottom: 10px;
+        }
+    }
+
+
+/* Header text inside the FAPA boxes */
+@media only screen and (max-width: 600px) {
+        div.feature h3  {
+    padding: 8px 15px;
+    width: 570px;
+    font-size: 15px;
+    font-weight: bold;
+    top: -5px;
+    position: relative;
+    margin-left: -8px;
+    text-align: left;
+    }
+    }
+
+/* 
+════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════
+BOXES
+════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════
+*/
+
+/* Container */
+.boxcontainer {
+	background: none;
+	height: auto;
+	padding: 0px;
+	justify-content: center;
+	display: flex
+}
+
+
+/* Alternate Container */
+.boxcontainerAlt {
+    width: 90%;
+    height: 200px;
+}
+
+/* Invisible Box */
+.dummybox{
+background: none;
+position: relative;
+text-align: left;
+width: 100%;
+overflow: auto;
+height: 10px;
+}
+
+
+/* Tall Title */
+.talltitle{
+position: relative;
+width: 40%;
+float: left;
+padding: 6px;
+margin: 10px;
+margin-bottom: -10px;
+}
+
+/* Long Title */
+.longtitle{
+position: relative;
+width: 97%;
+padding: 6px;
+margin: 10px;
+}
+
+
+/* Large Title */
+.bigtitle{
+position: relative;
+width: 97.5%;
+padding: 6px;
+}
+
+
+/* Left Medium Title */
+.mediumtitle{
+position: relative;
+width: 50%;
+padding: 6px;
+margin: 10px;
+margin-bottom: -10px;
+}
+
+/* Small Title */
+.smalltitle{
+position: relative;
+width: 35%;
+padding: 6px;
+margin: 10px;
+}
+
+
+
+/* Tall Box */
+.tallbox,
+.tallboxAlt{
+position: relative;
+text-align: left;
+float: left;
+width: 40%;
+overflow: auto;
+height: 500px;
+margin: 10px;
+border-top-left-radius: 0px;
+border-top-right-radius: 0px;
+border-bottom-left-radius: 0px;
+border-bottom-right-radius: 0px;
+}
+
+
+/* Long Box */
+.longbox,
+.longboxAlt{
+position: relative;
+text-align: left;
+width: 97%;
+overflow: auto;
+height: 100px;
+margin: 10px;
+margin-top: -10px;
+border-top-left-radius: 0px;
+border-top-right-radius: 0px;
+border-bottom-left-radius: 0px;
+border-bottom-right-radius: 0px;
+}
+
+
+
+/* Large Box */
+.bigbox,
+.bigboxAlt{
+position: relative;
+text-align: left;
+width: 97.5%;
+overflow: auto;
+height: 250px;
+border-top-left-radius: 0px;
+border-top-right-radius: 0px;
+border-bottom-left-radius: 0px;
+border-bottom-right-radius: 0px;
+}
+
+
+
+
+/* Medium Box */
+.mediumbox,
+.mediumboxAlt{
+float: right;
+text-align: left;
+position: relative;
+width: 50%;
+height: 234px;
+overflow: auto;
+margin: 10px;
+border-top-left-radius: 0px;
+border-top-right-radius: 0px;
+border-bottom-left-radius: 0px;
+border-bottom-right-radius: 0px;
+}
+
+
+/* Small Box */
+.smallbox,
+.smallboxAlt{
+font-size: 14px;
+float: left;
+position: relative;
+text-align: left;
+padding: 5px;
+overflow: auto;
+width: 35%;
+height: 200px;
+margin: 10px;
+margin-top: -10px;
+border-top-left-radius: 0px;
+border-top-right-radius: 0px;
+border-bottom-left-radius: 0px;
+border-bottom-right-radius: 0px;
+}
+
+
+
+/* Hover box */
+.lefthoverbox {
+	padding: 5px;
+    z-index: 100;
+    position: fixed;
+    border-bottom: none;
+	border-top-right-radius: 0px;
+    border-top-left-radius: 0px;
+	height: 50px;
+	width: 14%;
+    transition: 1s;
+    margin-bottom: -16px;
+    bottom: 0;
+    font-size: 14px;
+    text-align: left;
+    left: 10px;
+}
+
+.lefthoverbox:hover,
+.lefthoverbox:focus {
+    height: 400px;
+}
+
+
+/* Large Box Hover */
+.bigboxhover,
+.bigboxhoverAlt{
+position: relative;
+text-align: left;
+width: 97.5%;
+overflow: auto;
+height: 80px;
+transition: 1s;
+border-top-left-radius: 0px;
+border-top-right-radius: 0px;
+border-bottom-left-radius: 0px;
+border-bottom-right-radius: 0px;
+}
+
+.bigboxhover:hover,
+.bigboxhover:focus,
+.bigboxhoverAlt:hover,
+.bigboxhoverAlt:focus{
+    height: 280px;
+}
+
+/* Medium Box Hover */
+.mediumboxhover,
+.mediumboxhoverAlt{
+float: left;
+text-align: left;
+position: relative;
+width: 50%;
+height: 100px;
+overflow: auto;
+margin: 10px;
+transition: 1s;
+border-top-left-radius: 0px;
+border-top-right-radius: 0px;
+border-bottom-left-radius: 0px;
+border-bottom-right-radius: 0px;
+}
+
+.mediumboxhover:hover,
+.mediumboxhover:focus,
+.mediumboxhoverAlt:hover,
+.mediumboxhoverAlt:focus{
+    height: 250px;
+}
+
+/* Small Box Hover */
+.smallboxhover,
+.smallboxhoverAlt{
+float: left;
+position: relative;
+text-align: left;
+padding: 5px;
+overflow: auto;
+width: 35%;
+height: 100px;
+margin: 10px;
+margin-top: -10px;
+transition: 1s;
+border-top-left-radius: 0px;
+border-top-right-radius: 0px;
+border-bottom-left-radius: 0px;
+border-bottom-right-radius: 0px;
+}
+
+.smallboxhover:hover,
+.smallboxhover:focus,
+.smallboxhoverAlt:hover,
+.smallboxhoverAlt:focus{
+    height: 250px;
+}
+
+
+
+
+
+
+
+.tallboxAlt{
+border-top-left-radius: 0px;
+border-top-right-radius: 0px;
+border-bottom-left-radius: 0px;
+border-bottom-right-radius: 0px;
+}
+
+.longboxAlt{
+border-top-left-radius: 0px;
+border-top-right-radius: 0px;
+border-bottom-left-radius: 0px;
+border-bottom-right-radius: 0px;
+}
+
+.bigboxAlt{
+border-top-left-radius: 0px;
+border-top-right-radius: 0px;
+border-bottom-left-radius: 0px;
+border-bottom-right-radius: 0px;
+}
+
+.mediumboxAlt{
+border-top-left-radius: 0px;
+border-top-right-radius: 0px;
+border-bottom-left-radius: 0px;
+border-bottom-right-radius: 0px;
+}
+
+.smallboxAlt{
+border-top-left-radius: 0px;
+border-top-right-radius: 0px;
+border-bottom-left-radius: 0px;
+border-bottom-right-radius: 0px;
+}
+
+.bigboxhoverAlt{
+border-top-left-radius: 0px;
+border-top-right-radius: 0px;
+border-bottom-left-radius: 0px;
+border-bottom-right-radius: 0px;
+}
+
+.mediumboxhoverAlt{
+border-top-left-radius: 0px;
+border-top-right-radius: 0px;
+border-bottom-left-radius: 0px;
+border-bottom-right-radius: 0px;
+}
+
+.smallboxhoverAlt{
+border-top-left-radius: 0px;
+border-top-right-radius: 0px;
+border-bottom-left-radius: 0px;
+border-bottom-right-radius: 0px;
+}
